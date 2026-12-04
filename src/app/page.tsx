@@ -570,6 +570,7 @@ export default async function HomePage() {
                   src="/images/donation/volunteer.jpeg"
                   alt="Himalaya Sherpa Club volunteers serving at the Sonoma Community Thanksgiving Dinner"
                   fill
+                  unoptimized
                   sizes="(min-width: 1280px) 384px, (min-width: 821px) 33vw, 100vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-110"
                 />
@@ -586,14 +587,13 @@ export default async function HomePage() {
                   2 days to help feed 500–600 guests.
                 </p>
                 <p className="mb-4 text-sm text-mountain-600 dark:text-mountain-300">
-                  <strong>In partnership with:</strong> Sonoma Community Center,
+                  <strong>In collaboration with the host of the event :</strong> Sonoma Community Center,
                   Sonoma’s Rotary Clubs, &amp; Vintage House
                 </p>
                 <p className="text-mountain-700 dark:text-mountain-300">
                   Over two days at the Sonoma Veterans Memorial Hall, our members
                   worked alongside local partners to prep food and serve warm
-                  holiday meals to hundreds of community guests during Annual Thanksgiving Dinner
-                  hosted by the Sonoma Community Center in partnership with Sonoma’s Rotary Clubs and Vintage House.
+                  holiday meals to hundreds of community guests during Annual Thanksgiving Dinner events.
                 </p>
               </div>
             </article>
@@ -604,6 +604,7 @@ export default async function HomePage() {
                   src="/images/donation/cushion-mpcs.png"
                   alt="150 floor cushions donated by Himalaya Sherpa Club to MacArthur Park Charter School"
                   fill
+                  unoptimized
                   sizes="(min-width: 1280px) 384px, (min-width: 821px) 33vw, 100vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-110"
                 />
@@ -638,6 +639,7 @@ export default async function HomePage() {
                   src="/images/donation/dine-donate.png"
                   alt="Dine and Donate event flyers from La Casa and Taste of the Himalayas supporting local schools"
                   fill
+                  unoptimized
                   sizes="(min-width: 1280px) 384px, (min-width: 821px) 33vw, 100vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-110"
                 />
