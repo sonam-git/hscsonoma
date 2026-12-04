@@ -548,7 +548,7 @@ export default async function HomePage() {
           <div className="absolute inset-0 bg-gradient-to-b from-white/90 via-white/85 to-white/90 dark:from-black/75 dark:via-black/65 dark:to-black/70" />
           <div className="absolute inset-0 bg-black/10 dark:bg-black/35" />
         </div>
-        <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div className="container-custom relative z-10">
           <div className="mb-12 text-center">
             <p className="mb-2 text-sm font-medium uppercase tracking-wide text-burgundy-600 dark:text-burgundy-400">
               Our Commitment to Reciprocity
@@ -563,14 +563,14 @@ export default async function HomePage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
             <article className="card card-hover group flex h-full flex-col border border-cream-200 dark:border-mountain-700">
               <div className="relative aspect-video overflow-hidden">
                 <Image
                   src="/images/donation/volunteer.jpeg"
                   alt="Himalaya Sherpa Club volunteers serving at the Sonoma Community Thanksgiving Dinner"
                   fill
-                  sizes="(min-width: 1152px) 544px, (min-width: 821px) 50vw, 100vw"
+                  sizes="(min-width: 1280px) 384px, (min-width: 821px) 33vw, 100vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-110"
                 />
                 <span className="absolute left-4 top-4 rounded-full bg-burgundy-700 px-3 py-1 text-xs font-medium text-white">
@@ -592,7 +592,8 @@ export default async function HomePage() {
                 <p className="text-mountain-700 dark:text-mountain-300">
                   Over two days at the Sonoma Veterans Memorial Hall, our members
                   worked alongside local partners to prep food and serve warm
-                  holiday meals to hundreds of community guests.
+                  holiday meals to hundreds of community guests during Annual Thanksgiving Dinner
+                  hosted by the Sonoma Community Center in partnership with Sonoma’s Rotary Clubs and Vintage House.
                 </p>
               </div>
             </article>
@@ -603,7 +604,7 @@ export default async function HomePage() {
                   src="/images/donation/cushion-mpcs.png"
                   alt="150 floor cushions donated by Himalaya Sherpa Club to MacArthur Park Charter School"
                   fill
-                  sizes="(min-width: 1152px) 544px, (min-width: 821px) 50vw, 100vw"
+                  sizes="(min-width: 1280px) 384px, (min-width: 821px) 33vw, 100vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-110"
                 />
                 <span className="absolute left-4 top-4 rounded-full bg-burgundy-700 px-3 py-1 text-xs font-medium text-white">
@@ -616,7 +617,7 @@ export default async function HomePage() {
                 </h3>
                 <p className="mb-4 rounded-lg bg-burgundy-50 p-4 text-base text-burgundy-900 dark:bg-burgundy-900/30 dark:text-burgundy-200">
                   <strong>Our Contribution:</strong> Donated 150 floor cushions
-                  for elementary school assemblies.
+                  for elementary school students.
                 </p>
                 <p className="mb-4 text-sm text-mountain-600 dark:text-mountain-300">
                   <strong>In partnership with:</strong> MacArthur Park Charter
@@ -627,6 +628,40 @@ export default async function HomePage() {
                   donated 150 floor cushions so elementary students have
                   comfortable seating during school assemblies and group
                   activities.
+                </p>
+              </div>
+            </article>
+
+            <article className="card card-hover group flex h-full flex-col border border-cream-200 dark:border-mountain-700">
+              <div className="relative aspect-video overflow-hidden">
+                <Image
+                  src="/images/donation/dine-donate.png"
+                  alt="Dine and Donate event flyers from La Casa and Taste of the Himalayas supporting local schools"
+                  fill
+                  sizes="(min-width: 1280px) 384px, (min-width: 821px) 33vw, 100vw"
+                  className="object-cover transition-transform duration-500 group-hover:scale-110"
+                />
+                <span className="absolute left-4 top-4 rounded-full bg-burgundy-700 px-3 py-1 text-xs font-medium text-white">
+                  Dine and Donate
+                </span>
+              </div>
+              <div className="flex flex-1 flex-col p-6 sm:p-8">
+                <h3 className="mb-4 text-xl font-semibold text-mountain-900 transition-colors group-hover:text-burgundy-700 dark:text-cream-50 dark:group-hover:text-burgundy-400">
+                  Dine and Donate for Local Schools
+                </h3>
+                <p className="mb-4 rounded-lg bg-burgundy-50 p-4 text-base text-burgundy-900 dark:bg-burgundy-900/30 dark:text-burgundy-200">
+                  <strong>Our Contribution:</strong> Local Sherpa-owned
+                  restaurants donated a portion of the day&apos;s sales to
+                  support local schools.
+                </p>
+                <p className="mb-4 text-sm text-mountain-600 dark:text-mountain-300">
+                  <strong>Benefiting:</strong> Sassarini Elementary School and
+                  MacArthur Park Charter School
+                </p>
+                <p className="text-mountain-700 dark:text-mountain-300">
+                  Sherpa businesses in Sonoma, including La Casa and Taste of the
+                  Himalayas, hosted Dine and Donate events to give back to local
+                  students and families.
                 </p>
               </div>
             </article>
