@@ -10,6 +10,7 @@ const reelImages = [
   { src: "/images/events/charity/donation-3.jpg", alt: "charity-dinner 2026" },
   { src: "/images/events/charity/donation-4.jpg", alt: "charity-dinner 2026" },
   { src: "/images/events/charity/donation-5.jpg", alt: "charity-dinner 2026" },
+  { src: "/images/events/charity/hsc-1.jpg", alt: "charity-team 2026" },
   {
     src: "/images/hero/HSC-Lhosar-Party-2011.jpeg",
     alt: "HSC Lhosar Party 2011",

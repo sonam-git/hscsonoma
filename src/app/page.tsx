@@ -534,6 +534,106 @@ export default async function HomePage() {
         </div>
       </section>
 
+      <section
+        aria-labelledby="giving-back-title"
+        className="relative overflow-hidden py-14 md:py-20"
+      >
+        <div className="absolute inset-0">
+          <Image
+            src="/images/logos/hsc-wine.png"
+            alt=""
+            fill
+            className="object-content"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-white/90 via-white/85 to-white/90 dark:from-black/75 dark:via-black/65 dark:to-black/70" />
+          <div className="absolute inset-0 bg-black/10 dark:bg-black/35" />
+        </div>
+        <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-12 text-center">
+            <p className="mb-2 text-sm font-medium uppercase tracking-wide text-burgundy-600 dark:text-burgundy-400">
+              Our Commitment to Reciprocity
+            </p>
+            <h2 id="giving-back-title" className="section-title">
+              Giving Back to Sonoma
+            </h2>
+            <p className="section-subtitle">
+              Sonoma has welcomed our community with open arms. From supporting
+              local schools to volunteering at neighborhood dinners, we believe
+              in showing up and giving back to the place we call home.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+            <article className="card card-hover group flex h-full flex-col border border-cream-200 dark:border-mountain-700">
+              <div className="relative aspect-video overflow-hidden">
+                <Image
+                  src="/images/donation/volunteer.jpeg"
+                  alt="Himalaya Sherpa Club volunteers serving at the Sonoma Community Thanksgiving Dinner"
+                  fill
+                  sizes="(min-width: 1152px) 544px, (min-width: 821px) 50vw, 100vw"
+                  className="object-cover transition-transform duration-500 group-hover:scale-110"
+                />
+                <span className="absolute left-4 top-4 rounded-full bg-burgundy-700 px-3 py-1 text-xs font-medium text-white">
+                  Community Service
+                </span>
+              </div>
+              <div className="flex flex-1 flex-col p-6 sm:p-8">
+                <h3 className="mb-4 text-xl font-semibold text-mountain-900 transition-colors group-hover:text-burgundy-700 dark:text-cream-50 dark:group-hover:text-burgundy-400">
+                  Sonoma Community Thanksgiving Dinner
+                </h3>
+                <p className="mb-4 rounded-lg bg-burgundy-50 p-4 text-base text-burgundy-900 dark:bg-burgundy-900/30 dark:text-burgundy-200">
+                  <strong>Our Contribution:</strong> 10–15 volunteers served for
+                  2 days to help feed 500–600 guests.
+                </p>
+                <p className="mb-4 text-sm text-mountain-600 dark:text-mountain-300">
+                  <strong>In partnership with:</strong> Sonoma Community Center,
+                  Sonoma’s Rotary Clubs, &amp; Vintage House
+                </p>
+                <p className="text-mountain-700 dark:text-mountain-300">
+                  Over two days at the Sonoma Veterans Memorial Hall, our members
+                  worked alongside local partners to prep food and serve warm
+                  holiday meals to hundreds of community guests.
+                </p>
+              </div>
+            </article>
+
+            <article className="card card-hover group flex h-full flex-col border border-cream-200 dark:border-mountain-700">
+              <div className="relative aspect-video overflow-hidden">
+                <Image
+                  src="/images/donation/cushion-mpcs.png"
+                  alt="150 floor cushions donated by Himalaya Sherpa Club to MacArthur Park Charter School"
+                  fill
+                  sizes="(min-width: 1152px) 544px, (min-width: 821px) 50vw, 100vw"
+                  className="object-cover transition-transform duration-500 group-hover:scale-110"
+                />
+                <span className="absolute left-4 top-4 rounded-full bg-burgundy-700 px-3 py-1 text-xs font-medium text-white">
+                  Youth &amp; Education
+                </span>
+              </div>
+              <div className="flex flex-1 flex-col p-6 sm:p-8">
+                <h3 className="mb-4 text-xl font-semibold text-mountain-900 transition-colors group-hover:text-burgundy-700 dark:text-cream-50 dark:group-hover:text-burgundy-400">
+                  Classroom Cushions for Local Students
+                </h3>
+                <p className="mb-4 rounded-lg bg-burgundy-50 p-4 text-base text-burgundy-900 dark:bg-burgundy-900/30 dark:text-burgundy-200">
+                  <strong>Our Contribution:</strong> Donated 150 floor cushions
+                  for elementary school assemblies.
+                </p>
+                <p className="mb-4 text-sm text-mountain-600 dark:text-mountain-300">
+                  <strong>In partnership with:</strong> MacArthur Park Charter
+                  School
+                </p>
+                <p className="text-mountain-700 dark:text-mountain-300">
+                  To support local youth and give back to Sonoma families, we
+                  donated 150 floor cushions so elementary students have
+                  comfortable seating during school assemblies and group
+                  activities.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
       {/* Featured News Section (Hardcoded Media Coverage) */}
       <section className="relative pt-14 pb-10 md:py-20 overflow-hidden">
         <div className="absolute inset-0">
