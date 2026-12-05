@@ -10,6 +10,7 @@ interface GalleryImage {
   alt: string;
   caption?: string;
   category: string;
+  unoptimized?: boolean;
 }
 
 interface GalleryVideo {
@@ -62,12 +63,14 @@ const hardcodedGalleryImages: GalleryImage[] = [
     alt: "Annual Losar Celebration",
     caption: "Annual Nangbi Lhosar Festival",
     category: "Cultural",
+    unoptimized: true,
   },
   {
     src: "/images/events/annual/HSC-Lhosar2013.jpg",
     alt: "Annual Losar Celebration",
     caption: "Annual Nangbi Lhosar Festival 2013",
     category: "Cultural",
+    unoptimized: true,
   },
   {
     src: "/images/events/signature/labor-day-flex.jpg",
@@ -116,12 +119,14 @@ const hardcodedGalleryImages: GalleryImage[] = [
     alt: "Sherpa Dance Performance",
     caption: "Traditional Sherpa Dance",
     category: "Cultural",
+    unoptimized: true,
   },
   {
     src: "/images/hsfc/team.jpg",
     alt: "HSFC Team",
     caption: "HSFC Winning Sonoma Running Cup",
     category: "Sports",
+    unoptimized: true,
   },
   {
     src: "/images/hero/hscpicnic.jpg",
@@ -557,6 +562,7 @@ export default function GalleryPage() {
                       hardcodedGalleryImages[0].alt
                     }
                     fill
+                    unoptimized={filteredImages[currentIndex]?.unoptimized}
                     className="object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent dark:from-black/80" />
@@ -638,6 +644,7 @@ export default function GalleryPage() {
                       src={image.src}
                       alt={image.alt}
                       fill
+                      unoptimized={image.unoptimized}
                       className="object-cover group-hover:scale-110 transition-transform duration-500"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent dark:from-black/85 dark:via-black/45 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
@@ -735,6 +742,7 @@ export default function GalleryPage() {
                 hardcodedGalleryImages[0].alt
               }
               fill
+              unoptimized={filteredImages[currentIndex]?.unoptimized}
               className="object-contain"
             />
             {/* Caption */}
@@ -776,6 +784,7 @@ export default function GalleryPage() {
                   src={image.src}
                   alt={image.alt}
                   fill
+                  unoptimized={image.unoptimized}
                   className="object-cover"
                 />
               </button>

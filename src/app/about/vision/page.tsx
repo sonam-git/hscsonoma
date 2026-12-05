@@ -85,6 +85,7 @@ export default function OurVisionPage() {
                 src="/images/hsc/hsc-hall.png"
                 alt="Imaginary Himalayan Community Hall - AI Generated"
                 fill
+                unoptimized
                 className="object-cover"
               />
               {/* Gradient overlay at bottom for caption */}

@@ -109,6 +109,7 @@ export default function FoundingFamiliesPage() {
                     alt="Sherpa community roots in Sonoma"
                     width={500}
                     height={400}
+                    unoptimized
                     className="w-full rounded-2xl shadow-xl object-cover"
                   />
                   <p className="text-sm text-mountain-500 dark:text-mountain-400 text-center mt-3 italic">

@@ -31,10 +31,6 @@ const reelImages = [
   },
   { src: "/images/hero/sherpakids2020.png", alt: "Sonoma Sherpa Kids 2020" },
   {
-    src: "/images/hero/desktop-hero.png",
-    alt: "Sherpa Community in Wine Country",
-  },
-  {
     src: "/images/functional-bodies/advisory/sonoma-women-g.png",
     alt: "Sonoma Women Group",
   },

@@ -201,6 +201,7 @@ export default function FunctionalBodiesPage() {
                           src={member.image}
                           alt={member.name}
                           fill
+                          unoptimized={member.image === '/images/functional-bodies/board-member/tenzing-sherpa.jpg' || member.image === '/images/functional-bodies/board-member/pemba-lhaki.jpg'}
                           className="object-contain object-top"
                         />
                       </div>
@@ -241,6 +242,7 @@ export default function FunctionalBodiesPage() {
                           src={member.image}
                           alt={member.name}
                           fill
+                          unoptimized
                           className={`${member.isGroup ? 'object-contain p-6' : 'object-contain object-top'}`}
                         />
                       </div>
@@ -278,6 +280,7 @@ export default function FunctionalBodiesPage() {
                           src={member.image}
                           alt={member.name}
                           fill
+                          unoptimized
                           className="object-contain object-top"
                         />
                       </div>
@@ -329,6 +332,7 @@ export default function FunctionalBodiesPage() {
                                 alt={member.name}
                                 width={96}
                                 height={96}
+                                unoptimized
                                 className="object-cover w-full h-full"
                               />
                             ) : (
@@ -354,6 +358,7 @@ export default function FunctionalBodiesPage() {
                                 alt={member.name}
                                 width={96}
                                 height={96}
+                                unoptimized
                                 className="object-cover w-full h-full"
                               />
                             ) : (
@@ -393,6 +398,7 @@ export default function FunctionalBodiesPage() {
                                 alt={member.name}
                                 width={96}
                                 height={96}
+                                unoptimized
                                 className="object-cover w-full h-full"
                               />
                             ) : (
@@ -418,6 +424,7 @@ export default function FunctionalBodiesPage() {
                                 alt={member.name}
                                 width={96}
                                 height={96}
+                                unoptimized
                                 className="object-cover w-full h-full"
                               />
                             ) : (
