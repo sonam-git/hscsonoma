@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect, useRef } from "react";
-import Image from "next/image";
+import FallbackImage from "@/components/FallbackImage";
 
 // Type for gallery images (both hardcoded and Storyblok)
 interface GalleryImage {
@@ -552,7 +552,8 @@ export default function GalleryPage() {
                   className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl cursor-pointer"
                   onClick={() => openLightbox(currentIndex)}
                 >
-                  <Image
+                  <FallbackImage
+                    key={filteredImages[currentIndex]?.src || hardcodedGalleryImages[0].src}
                     src={
                       filteredImages[currentIndex]?.src ||
                       hardcodedGalleryImages[0].src
@@ -561,7 +562,6 @@ export default function GalleryPage() {
                       filteredImages[currentIndex]?.alt ||
                       hardcodedGalleryImages[0].alt
                     }
-                    fill
                     unoptimized={filteredImages[currentIndex]?.unoptimized}
                     className="object-cover"
                   />
@@ -640,10 +640,10 @@ export default function GalleryPage() {
                     onClick={() => openLightbox(index)}
                     className="group relative aspect-[4/3] rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 cursor-pointer hover:-translate-y-1"
                   >
-                    <Image
+                    <FallbackImage
+                      key={image.src}
                       src={image.src}
                       alt={image.alt}
-                      fill
                       unoptimized={image.unoptimized}
                       className="object-cover group-hover:scale-110 transition-transform duration-500"
                     />
@@ -732,7 +732,8 @@ export default function GalleryPage() {
             className="relative w-full max-w-5xl h-[70vh] md:h-[80vh] mx-12 md:mx-4"
             onClick={(e) => e.stopPropagation()}
           >
-            <Image
+            <FallbackImage
+              key={filteredImages[currentIndex]?.src || hardcodedGalleryImages[0].src}
               src={
                 filteredImages[currentIndex]?.src ||
                 hardcodedGalleryImages[0].src
@@ -741,7 +742,6 @@ export default function GalleryPage() {
                 filteredImages[currentIndex]?.alt ||
                 hardcodedGalleryImages[0].alt
               }
-              fill
               unoptimized={filteredImages[currentIndex]?.unoptimized}
               className="object-contain"
             />
@@ -780,10 +780,10 @@ export default function GalleryPage() {
                     : "opacity-50 hover:opacity-100"
                 }`}
               >
-                <Image
+                <FallbackImage
+                  key={image.src}
                   src={image.src}
                   alt={image.alt}
-                  fill
                   unoptimized={image.unoptimized}
                   className="object-cover"
                 />

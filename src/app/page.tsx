@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Metadata } from "next";
 import HeroPhotoReel from "@/components/HeroPhotoReel";
+import FallbackImage from "@/components/FallbackImage";
 import ConnectWithUs from "@/components/ConnectWithUs";
 import HomeEventsSection from "@/components/HomeEventsSection";
 import styles from "@/components/hero3d.module.css";
@@ -561,10 +562,9 @@ export default async function HomePage() {
             {featuredNews.map((news) => (
               <article key={news.id} className="card card-hover group">
                 <div className="relative aspect-[16/10] overflow-hidden">
-                  <Image
+                  <FallbackImage
                     src={news.image}
                     alt={news.title}
-                    fill
                     className="object-cover transition-transform duration-500 group-hover:scale-110"
                   />
                   <span className="absolute top-4 left-4 px-3 py-1 bg-burgundy-700 text-white text-xs font-medium rounded-full">

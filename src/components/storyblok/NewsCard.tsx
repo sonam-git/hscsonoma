@@ -1,5 +1,5 @@
 import { storyblokEditable } from '@storyblok/react';
-import Image from 'next/image';
+import FallbackImage from '@/components/FallbackImage';
 import Link from 'next/link';
 
 interface NewsCardProps {
@@ -31,10 +31,9 @@ export default function NewsCard({ blok }: NewsCardProps) {
       {/* Image */}
       <div className="relative aspect-[16/10] overflow-hidden">
         {blok.featured_image?.filename ? (
-          <Image
+          <FallbackImage
             src={blok.featured_image.filename}
             alt={blok.featured_image.alt || blok.title}
-            fill
             className="object-cover transition-transform duration-500 group-hover:scale-110"
           />
         ) : (

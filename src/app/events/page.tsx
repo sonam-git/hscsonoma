@@ -215,6 +215,7 @@ export default function EventsPage() {
                         src="/images/events/annual/losar.jpg"
                         alt="Annual Nangbi Lhosar Celebration"
                         fill
+                        unoptimized
                         className="object-cover"
                       />
                          <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent dark:from-black/85 p-4">
@@ -691,6 +692,7 @@ export default function EventsPage() {
                       src="/images/hero/summitlegend.jpg"
                       alt="Summit Legends Event"
                       fill
+                      unoptimized
                       className="object-fit"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent dark:from-black dark:via-black/70" />

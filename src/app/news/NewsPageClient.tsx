@@ -2,6 +2,7 @@
 
 import { useRef, useState } from 'react';
 import Image from 'next/image';
+import FallbackImage from '@/components/FallbackImage';
 import Link from 'next/link';
 import type { NewsArticle } from '@/data/news';
 import type { HomeNewsData } from '@/lib/storyblok-home';
@@ -89,12 +90,20 @@ function ArticleCard({ article }: { article: DisplayArticle }) {
 	const cardContent = (
 		<article className="bg-white dark:bg-mountain-800 rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 h-full">
 			<div className="relative aspect-[16/10] overflow-hidden">
-				<Image
-					src={article.image}
-					alt={article.title}
-					fill
-					className="object-cover group-hover:scale-105 transition-transform duration-500"
-				/>
+				{'id' in article ? (
+					<FallbackImage
+						src={article.image}
+						alt={article.title}
+						className="object-cover group-hover:scale-105 transition-transform duration-500"
+					/>
+				) : (
+					<Image
+						src={article.image}
+						alt={article.title}
+						fill
+						className="object-cover group-hover:scale-105 transition-transform duration-500"
+					/>
+				)}
 				<div className="absolute top-3 left-3 flex gap-2 z-10">
 					<span className="px-2 py-1 bg-burgundy-700/90 text-white text-xs font-medium rounded-full">
 						{article.category}

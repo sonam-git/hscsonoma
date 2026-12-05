@@ -1,7 +1,7 @@
 'use client';
 
 import { storyblokEditable } from '@storyblok/react';
-import Image from 'next/image';
+import FallbackImage from '@/components/FallbackImage';
 import Link from 'next/link';
 
 interface NewsItemProps {
@@ -43,10 +43,9 @@ export default function NewsItem({ blok }: NewsItemProps) {
       {/* Image */}
       <div className="relative aspect-[16/10] overflow-hidden">
         {blok.image?.filename ? (
-          <Image
+          <FallbackImage
             src={blok.image.filename}
             alt={blok.image.alt || blok.title}
-            fill
             className="object-cover transition-transform duration-500 group-hover:scale-110"
           />
         ) : (
