@@ -534,6 +534,92 @@ export default async function HomePage() {
         </div>
       </section>
 
+      {/* Featured News Section (Hardcoded Media Coverage) */}
+      <section className="relative pt-14 pb-10 md:py-20 overflow-hidden">
+        <div className="absolute inset-0">
+          <Image
+            src="/images/logos/hsc-wine.png"
+            alt="Wine Country Background"
+            fill
+            className="object-content"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-white/90 via-white/85 to-white/90 dark:from-black/75 dark:via-black/65 dark:to-black/70" />
+          <div className="absolute inset-0 bg-black/10 dark:bg-black/35" />
+        </div>
+
+        <div className="container-custom relative z-10">
+          <div className="text-center mb-12">
+            <p className="text-burgundy-600 dark:text-burgundy-400 font-medium mb-2 uppercase tracking-wide text-sm">
+              What The Media Says
+            </p>
+            <h2 className="section-title">Featured Stories</h2>
+             <p className="section-subtitle">
+              Explore highlights from our recent community service initiatives and our members' achievements, as featured across online media.
+            </p>
+          </div>
+          <div className="grid md:grid-cols-3 gap-8">
+            {featuredNews.map((news) => (
+              <article key={news.id} className="card card-hover group">
+                <div className="relative aspect-[16/10] overflow-hidden">
+                  <Image
+                    src={news.image}
+                    alt={news.title}
+                    fill
+                    className="object-cover transition-transform duration-500 group-hover:scale-110"
+                  />
+                  <span className="absolute top-4 left-4 px-3 py-1 bg-burgundy-700 text-white text-xs font-medium rounded-full">
+                    {news.category}
+                  </span>
+                </div>
+                <div className="p-6">
+                  <time className="text-sm text-mountain-500 dark:text-mountain-400 mb-2 block">
+                    {new Date(news.date).toLocaleDateString("en-US", {
+                      year: "numeric",
+                      month: "long",
+                      day: "numeric",
+                    })}
+                  </time>
+                  <h3 className="text-xl font-semibold text-mountain-900 dark:text-cream-50 mb-3 group-hover:text-burgundy-700 dark:group-hover:text-burgundy-400 transition-colors line-clamp-2 font-[Georgia,'Times_New_Roman',Times,serif]">
+                    {news.title}
+                  </h3>
+                  <p className="text-mountain-600 dark:text-mountain-300 line-clamp-3 mb-4 font-[Georgia,'Times_New_Roman',Times,serif]">
+                    {news.excerpt}
+                  </p>
+                  <Link
+                    href={`/news/${news.slug}`}
+                    className="inline-flex items-center text-burgundy-700 dark:text-burgundy-400 font-medium hover:text-burgundy-800 dark:hover:text-burgundy-300 transition-colors group/link"
+                    aria-label={`Read more about ${news.title}`}
+                  >
+                    Read More
+                    <svg
+                      className="w-4 h-4 ml-2 transition-transform group-hover/link:translate-x-1"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M17 8l4 4m0 0l-4 4m4-4H3"
+                      />
+                    </svg>
+                  </Link>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+
+        <div className="text-center mt-6 md:mt-10">
+          <Link href="/news" className="btn-secondary mt-4 md:mt-0">
+            View All News
+          </Link>
+        </div>
+      </section>
+
+           {/* Giving Back Section  */}
       <section
         aria-labelledby="giving-back-title"
         className="relative overflow-hidden py-14 md:py-20"
@@ -558,7 +644,7 @@ export default async function HomePage() {
             </h2>
             <p className="section-subtitle">
               Sonoma has welcomed our community with open arms. From supporting
-              local schools to volunteering at neighborhood dinners, we believe
+              local schools to volunteering at neighborhood events, we believe
               in showing up and giving back to the place we call home.
             </p>
           </div>
@@ -593,7 +679,7 @@ export default async function HomePage() {
                 <p className="text-mountain-700 dark:text-mountain-300">
                   Over two days at the Sonoma Veterans Memorial Hall, our members
                   worked alongside local partners to prep food and serve warm
-                  holiday meals to hundreds of community guests during Annual Thanksgiving Dinner events.
+                  holiday meals to hundreds of community guests during Annual Thanksgiving Dinner.
                 </p>
               </div>
             </article>
@@ -668,88 +754,6 @@ export default async function HomePage() {
               </div>
             </article>
           </div>
-        </div>
-      </section>
-
-      {/* Featured News Section (Hardcoded Media Coverage) */}
-      <section className="relative pt-14 pb-10 md:py-20 overflow-hidden">
-        <div className="absolute inset-0">
-          <Image
-            src="/images/logos/hsc-wine.png"
-            alt="Wine Country Background"
-            fill
-            className="object-content"
-          />
-          <div className="absolute inset-0 bg-gradient-to-b from-white/90 via-white/85 to-white/90 dark:from-black/75 dark:via-black/65 dark:to-black/70" />
-          <div className="absolute inset-0 bg-black/10 dark:bg-black/35" />
-        </div>
-
-        <div className="container-custom relative z-10">
-          <div className="text-center mb-12">
-            <p className="text-burgundy-600 dark:text-burgundy-400 font-medium mb-2 uppercase tracking-wide text-sm">
-              What The Media Says
-            </p>
-            <h2 className="section-title">Featured Stories</h2>
-          </div>
-          <div className="grid md:grid-cols-3 gap-8">
-            {featuredNews.map((news) => (
-              <article key={news.id} className="card card-hover group">
-                <div className="relative aspect-[16/10] overflow-hidden">
-                  <Image
-                    src={news.image}
-                    alt={news.title}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-110"
-                  />
-                  <span className="absolute top-4 left-4 px-3 py-1 bg-burgundy-700 text-white text-xs font-medium rounded-full">
-                    {news.category}
-                  </span>
-                </div>
-                <div className="p-6">
-                  <time className="text-sm text-mountain-500 dark:text-mountain-400 mb-2 block">
-                    {new Date(news.date).toLocaleDateString("en-US", {
-                      year: "numeric",
-                      month: "long",
-                      day: "numeric",
-                    })}
-                  </time>
-                  <h3 className="text-xl font-semibold text-mountain-900 dark:text-cream-50 mb-3 group-hover:text-burgundy-700 dark:group-hover:text-burgundy-400 transition-colors line-clamp-2 font-[Georgia,'Times_New_Roman',Times,serif]">
-                    {news.title}
-                  </h3>
-                  <p className="text-mountain-600 dark:text-mountain-300 line-clamp-3 mb-4 font-[Georgia,'Times_New_Roman',Times,serif]">
-                    {news.excerpt}
-                  </p>
-                  <Link
-                    href={`/news/${news.slug}`}
-                    className="inline-flex items-center text-burgundy-700 dark:text-burgundy-400 font-medium hover:text-burgundy-800 dark:hover:text-burgundy-300 transition-colors group/link"
-                    aria-label={`Read more about ${news.title}`}
-                  >
-                    Read More
-                    <svg
-                      className="w-4 h-4 ml-2 transition-transform group-hover/link:translate-x-1"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                      aria-hidden="true"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={2}
-                        d="M17 8l4 4m0 0l-4 4m4-4H3"
-                      />
-                    </svg>
-                  </Link>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-
-        <div className="text-center mt-6 md:mt-10">
-          <Link href="/news" className="btn-secondary mt-4 md:mt-0">
-            View All News
-          </Link>
         </div>
       </section>
 
